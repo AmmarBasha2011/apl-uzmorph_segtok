@@ -1,20 +1,20 @@
 {
-  "name": "uzmorph_segtok",
-  "package": "uzmorph-segtok",
-  "version": "1.0.0",
-  "title": "مكتبة uzmorph_segtok — مكتبة uzmorphsegtok للغة APL للغة APL",
-  "description": "مكتبة uzmorphsegtok للغة APL. كلمات عربية للغة APL تلف حزمة uzmorphsegtok.",
-  "entry": "uzmorph_segtok_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "uzmorph-segtok"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "uzmorph_segtok"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-uzmorph_segtok"
+ "name": "uzmorph_segtok",
+ "package": "uzmorph-segtok",
+ "version": "1.0.0",
+ "title": "مكتبة uzmorph_segtok للغة APL",
+ "description": "مكتبة uzmorphsegtok للغة APL. كلمات عربية للغة APL تلف حزمة uzmorphsegtok.",
+ "entry": "uzmorph_segtok_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "uzmorph-segtok"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "uzmorph_segtok"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-uzmorph_segtok"
 }
